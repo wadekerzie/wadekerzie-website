@@ -7,10 +7,10 @@ const scoringPillars = [
         score: 29,
         maxScore: 30,
         details: [
-            { label: 'Production systems', value: 'Unison (unified communications), STQ (white-label quoting), Add to Action (lead qualification), Zorli (consumer mobile app — App Store/Google Play), AI Solution Architect suite, Scout training infrastructure, lead generation engine' },
-            { label: 'Zorli architecture', value: 'Consumer mobile application with AWS S3 backend, encryption at rest and in transit, AI-powered semantic retrieval for personal information management' },
-            { label: 'Led development teams', value: 'Guided architecture and scoping for Zorli development in Replit' },
-            { label: 'Complexity demonstrated', value: 'Multi-channel orchestration, mobile app distribution, cloud infrastructure (AWS), security architecture, semantic search, real-time voice AI, multi-tenant SaaS' },
+            { label: 'Production systems', value: 'Oscar by Kerzie AI (an AI operating system set up for a business leader, launched November 2026), GotaGuy (SMS-native home repair marketplace, live in McKinney TX and Aurora CO), The Back Cover (AI-search readiness with a daily production refresh of a dealer\'s 300-plus-vehicle inventory feed), Unison (omnichannel lead response), TrueSeat (AI interview to candidate dossier)' },
+            { label: 'Architecture', value: 'LLM orchestration, voice (STT/TTS) and SMS pipelines, Stripe checkout and contractor dispatch, Supabase and Postgres, Railway and Vercel, Meta Marketing API' },
+            { label: 'Operating system', value: 'Wade OS, an AI operating system of scheduled agents, shipping gates and receipts that carries the technical execution across every product' },
+            { label: 'Complexity demonstrated', value: 'Multi-channel orchestration, live payments, AI-search verification against the model providers\' own crawlers, hosted candidate dossiers with provenance tiers' },
         ],
     },
     {
@@ -19,10 +19,10 @@ const scoringPillars = [
         score: 25,
         maxScore: 25,
         details: [
-            { label: 'Live revenue-generating systems', value: 'Unison (unified communications, January 2025), Add to Action for Kat Fabricators (live several months)' },
-            { label: 'Consumer product', value: 'Zorli launching to public app stores (App Store + Google Play)' },
-            { label: 'Add to Action', value: 'Multi-channel lead qualification system (outbound SMS + inbound voice AI agent)' },
-            { label: 'Standardized deployment process', value: 'SOPs for scout intake → ops team handoff workflow' },
+            { label: 'Live client systems', value: 'The Back Cover for Shortline Buick GMC (signed August 2026, daily refresh since August 31), plus paying Back Cover clients in golf instruction and behavioral health (November 2026)' },
+            { label: 'Earlier deliveries', value: 'Voice AI for Kat Fabricators (manufacturing) and Aim High Electrical (field services)' },
+            { label: 'Consumer and marketplace', value: 'GotaGuy live in two markets with live Stripe checkout and homeowner SMS; TrueSeat live at trueseat.io' },
+            { label: 'Verification discipline', value: 'The Shortline deployment is verified every morning and logged publicly at kerzie.ai/shortline-log' },
         ],
     },
     {
@@ -31,9 +31,9 @@ const scoringPillars = [
         score: 20,
         maxScore: 20,
         details: [
-            { label: 'Career revenue', value: '$380M+ in enterprise sales leadership' },
-            { label: 'Kerzie revenue model', value: '$2,500 setup + $1,000/month recurring (STQ), 20-50% commission structure (Scout program)' },
-            { label: 'ROI frameworks', value: 'Built-in proposal tools with quantified client value calculations' },
+            { label: 'Career revenue', value: '$420M+ in enterprise sales leadership; nine deals over $12M' },
+            { label: 'Kerzie revenue model', value: 'Productized offers: Oscar by Kerzie AI (a 30-day setup) and The Back Cover (setup plus monthly); a referral-partner and seller motion for The Back Cover' },
+            { label: 'Published method', value: 'The Kerzie Effect (kerzie.ai/kerzie-effect)' },
         ],
     },
     {
@@ -42,15 +42,9 @@ const scoringPillars = [
         score: 15,
         maxScore: 15,
         details: [
-            { label: 'Paid training engagements', value: 'AI Basics workshops for Kat Fabricators, Architectural Security Group (30+ attendees), Association of Directory Publishers' },
-            {
-                label: 'Public educational content', value: 'Published Notion training curriculum + 2-hour YouTube workshop', links: [
-                    { text: 'Notion curriculum', url: 'https://abrupt-cornet-6e8.notion.site/AI-Freedom-Express-Fundamentals-Kat-Fabricators-221ded1bc3ae800faa97d8348b74a53c' },
-                    { text: 'YouTube workshop', url: 'https://youtu.be/ZAGF-mwD63E' }
-                ]
-            },
-            { label: 'Multiple delivery formats', value: 'In-person conference room sessions, live workshops, online content' },
-            { label: 'Professional materials', value: 'Structured, repeatable curriculum with documentation' },
+            { label: 'Applied in production', value: 'AI systems deployed in production across multiple verticals.' },
+            { label: 'Published', value: "Nation's Restaurant News, August 2026; LawFuel, September 2026; Small Business Currents, September 2026; Plumbing & Mechanical and Supply House Times, September 2026; essays The Kerzie Effect, The Consequence Clock and The Blast Door at kerzie.ai" },
+            { label: 'On camera', value: 'AI in the Wild, the show on the Kerzie AI YouTube channel; 56-episode podcast archive; guest on The Dealer Playbook podcast, October 2026; guest on The Sales Leadership Lab podcast, recorded October 2026' },
         ],
     },
     {
@@ -59,10 +53,10 @@ const scoringPillars = [
         score: 9,
         maxScore: 10,
         details: [
-            { label: 'Cloud infrastructure', value: 'AWS S3, encryption at rest and in transit, secure storage architecture' },
-            { label: 'Development', value: 'Antigravity IDE, Replit, Git/GitHub, Vercel, mobile app deployment (App Store/Google Play)' },
-            { label: 'AI & Automation', value: 'GoHighLevel, Zapier (Silver Partner), Make, GPT-4, Claude, Anthropic API, semantic retrieval systems' },
-            { label: 'Platforms', value: 'Salesforce, HubSpot, voice/SMS orchestration, real-time AI agents, database architecture' },
+            { label: 'Cloud and infrastructure', value: 'Supabase, Postgres, Railway, Vercel, AWS S3' },
+            { label: 'Development', value: 'Claude Code, Git/GitHub, Vite/React, Next.js, mobile app deployment (App Store/Google Play)' },
+            { label: 'AI and automation', value: 'Claude API and Agent SDK, n8n, LangFlow, GoHighLevel, Zapier, Make, HeyGen, ElevenLabs' },
+            { label: 'Platforms', value: 'Stripe, SMS orchestration, Meta Marketing API, Salesforce, HubSpot' },
             { label: 'Security', value: 'Encryption standards, secure data handling, authentication/authorization' },
         ],
     },
@@ -101,7 +95,7 @@ export default function CompetencyBadge() {
                     <span className="text-sm text-[#AABBCC]">Applied AI Competency Index™</span>
                     <span className="text-lg font-bold text-white">{totalScore}/{maxTotalScore}</span>
                 </div>
-                <span className="text-xs text-[#AABBCC]">(Verified Architect)</span>
+                <span className="text-xs text-[#AABBCC]">(self-assessed)</span>
                 <svg
                     className="w-4 h-4 text-secondary group-hover:text-accent transition-colors"
                     fill="none"
@@ -135,7 +129,7 @@ export default function CompetencyBadge() {
                                     Applied AI Competency Index™
                                 </h2>
                                 <p className="text-sm text-secondary">
-                                    Score: <span className="font-semibold text-primary">{totalScore}/{maxTotalScore}</span> (Verified Architect)
+                                    Score: <span className="font-semibold text-primary">{totalScore}/{maxTotalScore}</span> (self-assessed against five weighted pillars)
                                 </p>
                             </div>
                             <button
@@ -153,7 +147,7 @@ export default function CompetencyBadge() {
                         <div className="overflow-y-auto max-h-[calc(90vh-140px)] px-6 py-4">
                             {/* Description */}
                             <p className="text-secondary text-sm mb-6 leading-relaxed">
-                                The AACI measures verified implementation capability across five weighted pillars. This is not a self-assessment—it's based on documented systems, deployments, and revenue impact.
+                                The AACI is Wade's own applied AI scorecard, scored against five weighted pillars. It is a self-assessment, not a third-party certification: every point ties to a system, deployment or result listed below that you can check.
                             </p>
 
                             {/* Scoring Breakdown */}

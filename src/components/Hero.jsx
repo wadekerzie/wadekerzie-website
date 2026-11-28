@@ -12,7 +12,7 @@ export default function Hero() {
                         Problem solver. Always have been. Always will be.
                     </p>
                     <p className="text-xl md:text-2xl text-[#AABBCC] mb-8 leading-relaxed">
-                        $380M+ career revenue. 30 years building and closing. Production AI in market now.
+                        $420M+ career revenue. 30 years building and closing. Production AI in market now.
                     </p>
                     <div className="mb-8">
                         <CompetencyBadge />
